@@ -1,0 +1,17 @@
+{
+  "_help": "عبّي التوكن فقط وشغّل. الباقي اختياري.",
+  "token": "PUT_YOUR_BOT_TOKEN_HERE",
+  "ownerId": "",
+  "_ownerId": "اختياري: ايدي حسابك لاستلام رسالة الخاص عند الوصول للهدف. إذا تركته فارغ يأخذه البوت تلقائياً من مالك التطبيق.",
+  "targetRules": 100,
+  "mentionLimit": 5,
+  "wordGroups": [
+    ["idiot", "stupid", "moron", "dumbass", "imbecile"],
+    ["loser", "trash", "garbage", "pathetic", "worthless"],
+    ["shut up", "shutup", "stfu", "get lost", "go away"],
+    ["scam", "free nitro", "free robux", "giveaway link", "click here"],
+    ["حمار", "غبي", "تافه", "حقير", "واطي"],
+    ["كلب", "خنزير", "قذر", "وسخ", "منحط"]
+  ],
+  "_wordGroups": "6 مجموعات كلمات = 6 قواعد كلمات محظورة (الحد الأقصى لديسكورد). عدّلها كما تحب."
+}
