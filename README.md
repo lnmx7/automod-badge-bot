@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/automod-badge-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/automod_badge_bot.zip)
 
 **Version:** 2.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `AutoMod` `Badge` `Uses AutoMod` `Slash Commands` `discord.js` `Node.js` `JavaScript` `Dark Studio`
 
 ## 🚀 Setup
