@@ -2,7 +2,7 @@
 
 > A ready-made project that helps you earn the Uses AutoMod badge for your bot. It is not a moderation or protection bot, just a tool you run once to get the badge: a single /automod command creates every AutoMod rule in a server (6 blocked-word rules + spam + flagged words + mention spam + member profile = 10 rules) and tells you to move to the next server once the limit is reached. /check tells you whether a server is complete, and /progress shows how many rules you made, how many are left and how many new servers you need. When you reach 100 rules it DMs you (or posts in the last channel you used) and tells you to wait for the badge, which usually appears within 24 hours. One file, one intent, works by filling in the token only, and every message is a clean embed.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/automod-badge-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/automod_badge_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/automod-badge-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/automod_badge_bot.zip)
 
 **Version:** 2.0.0  
 **Language:** JavaScript  
@@ -50,6 +50,6 @@ node index.js
 مشروع جاهز يساعدك تحصل على شارة Uses AutoMod لبوتك. هو مو بوت إدارة أو حماية، بل أداة تشغّلها مرة وحدة بس عشان توصل للشارة: أمر واحد /automod ينشئ كل قواعد AutoMod في السيرفر (6 قواعد كلمات محظورة + سبام + كلمات مسيئة جاهزة + سبام منشنات + بروفايل الأعضاء = 10 قواعد)، وإذا وصل الحد يقولك انتقل للسيرفر التالي. أمر /check يفحص هل السيرفر مكتمل، وأمر /progress يعرض كم قاعدة سوّيت وكم باقي وكم سيرفر جديد تحتاج. وعند وصول 100 قاعدة يرسل لك رسالة خاص (أو في آخر روم استعملته) ويقولك تنتظر الشارة، وغالباً تظهر خلال 24 ساعة. ملف واحد وintent واحد، يشتغل بتعبئة التوكن فقط، والرسائل كلها Embeds مرتبة.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/automod-badge-bot/releases)
